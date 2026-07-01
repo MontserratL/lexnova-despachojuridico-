@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lex Nova | Despacho de Abogados — Civil, Mercantil, Laboral y Corporativo</title>
+<meta name="description" content="Lex Nova es un despacho jurídico especializado en derecho civil y familiar, mercantil, laboral, asesoría empresarial y propiedad intelectual. Agenda tu asesoría legal hoy.">
+<meta name="keywords" content="despacho jurídico, abogados, derecho civil, derecho familiar, derecho mercantil, derecho laboral, asesoría empresarial, propiedad intelectual, marcas, abogado cerca de mí">
+<meta name="author" content="Lex Nova, Firma Jurídica">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.lexnova.mx/">
+
+<!-- Open Graph / redes sociales -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lex Nova | Despacho de Abogados — Estrategia, Experiencia, Resultados">
+<meta property="og:description" content="Asesoría legal en derecho civil, mercantil, laboral, corporativo y propiedad intelectual. Agenda tu asesoría con Lex Nova.">
+<meta property="og:url" content="https://www.lexnova.mx/">
+<meta property="og:locale" content="es_MX">
+
+<!-- Datos estructurados para Google (negocio local / despacho legal) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Attorney",
+  "name": "Lex Nova, Firma Jurídica",
+  "description": "Despacho jurídico especializado en derecho civil y familiar, mercantil, laboral, asesoría empresarial y propiedad intelectual.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Portal Hidalgo No. 14, interior 18, planta alta",
+    "addressCountry": "MX"
+  },
+  "telephone": ["+52-342-109-6683", "+52-342-105-7901"],
+  "url": "https://www.lexnova.mx/",
+  "openingHours": "Mo-Fr 09:00-13:00",
+  "priceRange": "$$",
+  "areaServed": "MX",
+  "knowsAbout": [
+    "Derecho civil y familiar",
+    "Derecho mercantil",
+    "Derecho laboral y seguridad social",
+    "Asesoría empresarial y contratos",
+    "Propiedad intelectual y marcas"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#0E1B33;
+    --navy:#162A4D;
+    --navy-light:#274270;
+    --gold:#C7A24A;
+    --gold-soft:#E3CD93;
+    --cream:#F3EEE3;
+    --ink:#1B1A17;
+    --rule:rgba(199,162,74,0.35);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces',serif;
+    font-optical-sizing:auto;
+    letter-spacing:-0.01em;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px;}
+
+  /* Focus visibility */
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--gold);
+    outline-offset:3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+  }
+
+  /* ===== Header ===== */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    background:rgba(14,27,51,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid rgba(199,162,74,0.18);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 28px; max-width:1140px; margin:0 auto;
+  }
+  .brand{
+    color:var(--cream);
+    font-family:'Fraunces',serif;
+    font-size:1.4rem;
+    font-weight:600;
+    display:flex; align-items:baseline; gap:6px;
+  }
+  .brand .dot{color:var(--gold);}
+  .brand small{
+    display:block;
+    font-family:'Inter',sans-serif;
+    font-size:0.55rem;
+    letter-spacing:0.18em;
+    color:var(--gold-soft);
+    font-weight:500;
+    text-transform:uppercase;
+  }
+  nav ul{display:flex; gap:34px; list-style:none;}
+  nav ul a{
+    color:var(--cream);
+    font-size:0.85rem;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    position:relative;
+    padding-bottom:4px;
+  }
+  nav ul a::after{
+    content:""; position:absolute; left:0; bottom:0; height:1px; width:0;
+    background:var(--gold); transition:width .3s ease;
+  }
+  nav ul a:hover::after{width:100%;}
+  .nav-cta{
+    border:1px solid var(--gold); color:var(--gold-soft) !important;
+    padding:9px 18px; font-size:0.78rem; letter-spacing:0.06em;
+    text-transform:uppercase; border-radius:2px;
+    transition:background .25s ease, color .25s ease;
+  }
+  .nav-cta:hover{background:var(--gold); color:var(--navy-deep) !important;}
+  .menu-btn{display:none; background:none; border:none; color:var(--cream); font-size:1.6rem; cursor:pointer;}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;
+    min-height:92vh;
+    background:radial-gradient(circle at 80% 0%, var(--navy-light) 0%, var(--navy) 45%, var(--navy-deep) 100%);
+    display:flex; align-items:center;
+    overflow:hidden;
+    padding-top:110px;
+  }
+  .columns-bg{
+    position:absolute; inset:0; z-index:0;
+    display:flex; justify-content:flex-end; align-items:flex-end;
+    gap:22px; padding-right:6%; opacity:0.5;
+  }
+  .columns-bg .col{
+    width:46px; background:linear-gradient(180deg, rgba(231,210,150,0.0), rgba(231,210,150,0.12));
+    border-left:1px solid rgba(231,210,150,0.18);
+    border-right:1px solid rgba(231,210,150,0.18);
+    height:62%;
+    position:relative;
+  }
+  .columns-bg .col::before{
+    content:""; position:absolute; top:-14px; left:-8px; right:-8px; height:14px;
+    background:rgba(231,210,150,0.16);
+  }
+  .columns-bg .col:nth-child(1){height:48%;}
+  .columns-bg .col:nth-child(2){height:70%;}
+  .columns-bg .col:nth-child(3){height:58%;}
+  .columns-bg .col:nth-child(4){height:78%;}
+  .columns-bg .col:nth-child(5){height:54%;}
+
+  .hero-inner{position:relative; z-index:2; max-width:1140px; margin:0 auto; padding:0 28px; width:100%;}
+  .eyebrow{
+    color:var(--gold-soft);
+    text-transform:uppercase;
+    letter-spacing:0.2em;
+    font-size:0.78rem;
+    margin-bottom:22px;
+    display:flex; align-items:center; gap:14px;
+  }
+  .eyebrow::before{content:""; width:34px; height:1px; background:var(--gold);}
+  .hero h1{
+    color:var(--cream);
+    font-size:clamp(2.6rem, 6vw, 4.6rem);
+    font-weight:600;
+    line-height:1.04;
+    max-width:760px;
+  }
+  .hero h1 em{
+    font-style:italic; color:var(--gold-soft); font-weight:500;
+  }
+  .hero p.lede{
+    color:rgba(243,238,227,0.78);
+    font-size:1.1rem;
+    max-width:520px;
+    margin-top:26px;
+  }
+  .hero-actions{display:flex; gap:18px; margin-top:42px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:15px 30px; font-size:0.85rem; letter-spacing:0.06em;
+    text-transform:uppercase; border-radius:2px; cursor:pointer; border:1px solid transparent;
+    transition:transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease;
+  }
+  .btn-primary{background:var(--gold); color:var(--navy-deep);}
+  .btn-primary:hover{transform:translateY(-2px); background:var(--gold-soft);}
+  .btn-ghost{border-color:rgba(243,238,227,0.4); color:var(--cream);}
+  .btn-ghost:hover{border-color:var(--gold); color:var(--gold-soft); transform:translateY(-2px);}
+
+  .hero-foot{
+    position:absolute; bottom:0; left:0; right:0;
+    display:flex; justify-content:space-between; align-items:center;
+    padding:22px 28px; max-width:1140px; margin:0 auto;
+    border-top:1px solid rgba(231,210,150,0.15);
+    color:rgba(243,238,227,0.55);
+    font-size:0.78rem;
+    letter-spacing:0.04em;
+  }
+
+  /* ===== Section heading pattern ===== */
+  .section{padding:120px 0;}
+  .section-head{max-width:620px; margin-bottom:64px;}
+  .section-head .eyebrow{color:var(--navy-light); margin-bottom:16px;}
+  .section-head .eyebrow::before{background:var(--gold);}
+  .section-head h2{
+    font-size:clamp(2rem, 3.4vw, 2.8rem);
+    color:var(--navy-deep);
+    font-weight:600;
+  }
+  .section-head p{color:#5a564a; margin-top:18px; font-size:1.02rem;}
+
+  /* ===== Services ===== */
+  .services{background:var(--cream);}
+  .service-list{
+    border-top:1px solid var(--rule);
+  }
+  .service-row{
+    display:grid;
+    grid-template-columns:90px 1fr 1fr;
+    gap:30px;
+    padding:34px 0;
+    border-bottom:1px solid var(--rule);
+    align-items:start;
+    transition:background .3s ease;
+  }
+  .service-row:hover{background:rgba(199,162,74,0.07);}
+  .service-num{
+    font-family:'Fraunces',serif;
+    color:var(--gold);
+    font-size:1.3rem;
+    font-weight:500;
+  }
+  .service-row h3{
+    font-size:1.35rem;
+    color:var(--navy-deep);
+    font-weight:600;
+  }
+  .service-row p{color:#5a564a; font-size:0.97rem;}
+  @media (max-width:760px){
+    .service-row{grid-template-columns:50px 1fr; }
+    .service-row p{grid-column:2; }
+  }
+
+  /* ===== About / Pillars ===== */
+  .about{background:var(--navy-deep); color:var(--cream); position:relative; overflow:hidden;}
+  .about .wrap{display:grid; grid-template-columns:1.1fr 1fr; gap:80px; align-items:center;}
+  .about-pillars{
+    display:flex; gap:18px; align-items:flex-end; height:320px; justify-content:center;
+  }
+  .pillar{
+    width:54px; background:linear-gradient(180deg, var(--gold-soft), var(--gold));
+    position:relative; border-radius:2px 2px 0 0;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+  }
+  .pillar::before{
+    content:""; position:absolute; top:-10px; left:-10px; right:-10px; height:10px;
+    background:var(--gold-soft); border-radius:2px;
+  }
+  .pillar.p1{height:62%;}
+  .pillar.p2{height:100%;}
+  .pillar.p3{height:78%;}
+  .pillar-label{
+    text-align:center; margin-top:14px; font-size:0.7rem; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--gold-soft);
+  }
+  .about-pillars-wrap{display:flex; gap:18px;}
+  .about-text .eyebrow{color:var(--gold-soft);}
+  .about-text .eyebrow::before{background:var(--gold);}
+  .about-text h2{font-size:clamp(1.9rem,3vw,2.5rem); font-weight:600; margin-bottom:22px;}
+  .about-text p{color:rgba(243,238,227,0.75); margin-bottom:16px; font-size:1.02rem;}
+  .stat-row{display:flex; gap:44px; margin-top:38px;}
+  .stat strong{display:block; font-family:'Fraunces',serif; font-size:2rem; color:var(--gold-soft);}
+  .stat span{font-size:0.78rem; letter-spacing:0.05em; text-transform:uppercase; color:rgba(243,238,227,0.6);}
+  @media (max-width:840px){
+    .about .wrap{grid-template-columns:1fr; gap:50px;}
+    .about-pillars{order:-1; height:220px;}
+  }
+
+  /* ===== CTA banner ===== */
+  .cta-band{
+    background:var(--gold);
+    padding:60px 0;
+  }
+  .cta-band .wrap{
+    display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap;
+  }
+  .cta-band h2{color:var(--navy-deep); font-size:clamp(1.6rem,2.6vw,2.1rem); font-weight:600; max-width:540px;}
+  .cta-band .btn-primary{background:var(--navy-deep); color:var(--cream);}
+  .cta-band .btn-primary:hover{background:var(--navy);}
+
+  /* ===== Contact ===== */
+  .contact{background:var(--cream);}
+  .contact .wrap{display:grid; grid-template-columns:1fr 1fr; gap:70px;}
+  .contact-info dl{display:flex; flex-direction:column; gap:30px;}
+  .contact-info dt{
+    font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold);
+    margin-bottom:6px; font-weight:600;
+  }
+  .contact-info dd{font-size:1.08rem; color:var(--navy-deep);}
+  .contact-info dd a{border-bottom:1px solid transparent; transition:border-color .25s ease;}
+  .contact-info dd a:hover{border-color:var(--navy-deep);}
+
+  .contact-form{
+    background:var(--navy-deep); padding:44px; border-radius:4px;
+  }
+  .contact-form h3{color:var(--cream); font-size:1.3rem; margin-bottom:6px;}
+  .contact-form p.hint{color:rgba(243,238,227,0.6); font-size:0.92rem; margin-bottom:28px;}
+  .field{margin-bottom:20px;}
+  .field label{
+    display:block; color:var(--gold-soft); font-size:0.75rem; letter-spacing:0.08em;
+    text-transform:uppercase; margin-bottom:8px;
+  }
+  .field input, .field select, .field textarea{
+    width:100%; background:rgba(243,238,227,0.06); border:1px solid rgba(243,238,227,0.2);
+    color:var(--cream); padding:13px 14px; font-family:'Inter',sans-serif; font-size:0.95rem;
+    border-radius:2px;
+  }
+  .field input::placeholder, .field textarea::placeholder{color:rgba(243,238,227,0.35);}
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:none; border-color:var(--gold);
+  }
+  .field textarea{resize:vertical; min-height:90px;}
+  .submit-btn{
+    width:100%; background:var(--gold); color:var(--navy-deep); border:none;
+    padding:15px; font-size:0.85rem; letter-spacing:0.06em; text-transform:uppercase;
+    border-radius:2px; cursor:pointer; transition:background .25s ease;
+    font-family:'Inter',sans-serif; font-weight:600;
+  }
+  .submit-btn:hover{background:var(--gold-soft);}
+  .form-msg{margin-top:14px; font-size:0.88rem; color:var(--gold-soft); display:none;}
+  @media (max-width:840px){
+    .contact .wrap{grid-template-columns:1fr;}
+  }
+
+  /* ===== Footer ===== */
+  footer{background:var(--navy-deep); border-top:1px solid rgba(231,210,150,0.15); padding:50px 0 30px;}
+  footer .wrap{display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:30px;}
+  footer .brand{margin-bottom:8px;}
+  footer .foot-col p, footer .foot-col a{color:rgba(243,238,227,0.6); font-size:0.88rem; line-height:1.8;}
+  footer .copyright{
+    margin-top:40px; padding-top:24px; border-top:1px solid rgba(231,210,150,0.1);
+    color:rgba(243,238,227,0.4); font-size:0.78rem; text-align:center;
+  }
+
+  /* mobile nav */
+  @media (max-width:840px){
+    nav ul{display:none;}
+    .nav-cta{display:none;}
+    .menu-btn{display:block;}
+  }
+
+  /* fade-in on scroll */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.show{opacity:1; transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#" class="brand">LEX<span class="dot">·</span>NOVA
+      <small style="margin-left:8px;">Firma Jurídica</small>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a href="#contacto" class="nav-cta">Agenda tu asesoría</a>
+    <button class="menu-btn" aria-label="Abrir menú">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="columns-bg">
+    <div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="eyebrow">Estrategia · Experiencia · Resultados</div>
+    <h1>Defendemos lo que <em>construyes</em>, con estrategia legal de precisión.</h1>
+    <p class="lede">Lex Nova es una firma jurídica que acompaña a personas y empresas en sus decisiones más importantes: civil, mercantil, laboral, corporativo y propiedad intelectual.</p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn btn-primary">Agenda tu asesoría</a>
+      <a href="#servicios" class="btn btn-ghost">Ver áreas de práctica</a>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <span>Portal Hidalgo No. 14, interior 18, planta alta</span>
+    <span>342&nbsp;109&nbsp;6683 · 342&nbsp;105&nbsp;7901</span>
+  </div>
+</section>
+
+<section class="services section" id="servicios">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Nuestros servicios</div>
+      <h2>Cinco áreas de práctica, un solo equipo.</h2>
+      <p>Cada caso se atiende con la misma rigurosidad: entender el problema a fondo antes de proponer una estrategia.</p>
+    </div>
+    <div class="service-list">
+      <div class="service-row reveal">
+        <div class="service-num">01</div>
+        <h3>Derecho civil y familiar</h3>
+        <p>Contratos, sucesiones, divorcios, pensión alimenticia y conflictos patrimoniales resueltos con sensibilidad y firmeza.</p>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-num">02</div>
+        <h3>Derecho mercantil</h3>
+        <p>Constitución de sociedades, cobranza judicial, controversias comerciales y litigio mercantil.</p>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-num">03</div>
+        <h3>Derecho laboral y seguridad social</h3>
+        <p>Defensa patronal y de trabajadores, despidos, juicios laborales y trámites ante el IMSS e Infonavit.</p>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-num">04</div>
+        <h3>Asesoría empresarial y contratos</h3>
+        <p>Redacción y revisión de contratos, gobierno corporativo y acompañamiento legal permanente para tu negocio.</p>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-num">05</div>
+        <h3>Propiedad intelectual y marcas</h3>
+        <p>Registro de marcas, protección de derechos de autor y defensa frente a infracciones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="nosotros">
+  <div class="wrap">
+    <div class="about-text reveal">
+      <div class="eyebrow">Quiénes somos</div>
+      <h2>Tres principios sostienen cada caso que tomamos.</h2>
+      <p>En Lex Nova creemos que la fortaleza legal se construye igual que una estructura: con cimientos claros, columnas firmes y un criterio que no cede bajo presión.</p>
+      <p>Combinamos experiencia litigiosa con asesoría preventiva, para que nuestros clientes lleguen a los conflictos preparados — o, mejor aún, los eviten.</p>
+      <div class="stat-row">
+        <div class="stat"><strong>5</strong><span>Áreas de práctica</span></div>
+        <div class="stat"><strong>+10</strong><span>Años de trayectoria</span></div>
+        <div class="stat"><strong>100%</strong><span>Asesoría personalizada</span></div>
+      </div>
+    </div>
+    <div class="about-pillars-wrap reveal">
+      <div>
+        <div class="about-pillars"><div class="pillar p1"></div></div>
+        <div class="pillar-label">Estrategia</div>
+      </div>
+      <div>
+        <div class="about-pillars"><div class="pillar p2"></div></div>
+        <div class="pillar-label">Experiencia</div>
+      </div>
+      <div>
+        <div class="about-pillars"><div class="pillar p3"></div></div>
+        <div class="pillar-label">Resultados</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Una decisión legal mal asesorada cuesta más que una consulta.</h2>
+    <a href="#contacto" class="btn btn-primary">Agenda tu asesoría</a>
+  </div>
+</section>
+
+<section class="contact section" id="contacto">
+  <div class="wrap">
+    <div class="contact-info reveal">
+      <div class="section-head" style="margin-bottom:40px;">
+        <div class="eyebrow">Contacto</div>
+        <h2>Habla con nosotros</h2>
+      </div>
+      <dl>
+        <div>
+          <dt>Teléfonos</dt>
+          <dd><a href="tel:+523421096683">342 109 6683</a> · <a href="tel:+523421057901">342 105 7901</a></dd>
+        </div>
+        <div>
+          <dt>Dirección</dt>
+          <dd>Portal Hidalgo No. 14, interior 18, planta alta</dd>
+        </div>
+        <div>
+          <dt>Horario</dt>
+          <dd>Lunes a viernes, 9:00 – 13:00 h</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="contact-form reveal">
+      <h3>Solicita tu asesoría</h3>
+      <p class="hint">Cuéntanos brevemente tu caso y te contactamos en menos de 24 horas.</p>
+      <form id="contactForm" action="https://formspree.io/f/xnjkgogg" method="POST">
+        <input type="hidden" name="_subject" value="Nueva solicitud de asesoría — Lex Nova">
+        <input type="hidden" name="_next" value="">
+        <input type="text" name="_gotcha" style="display:none">
+        <div class="field">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="nombre" placeholder="Tu nombre completo" required>
+        </div>
+        <div class="field">
+          <label for="phone">Teléfono</label>
+          <input type="tel" id="phone" name="telefono" placeholder="Tu número de contacto" required>
+        </div>
+        <div class="field">
+          <label for="area">Área de interés</label>
+          <select id="area" name="area_de_interes">
+            <option>Derecho civil y familiar</option>
+            <option>Derecho mercantil</option>
+            <option>Derecho laboral y seguridad social</option>
+            <option>Asesoría empresarial y contratos</option>
+            <option>Propiedad intelectual y marcas</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="msg">Cuéntanos tu caso</label>
+          <textarea id="msg" name="mensaje" placeholder="Describe brevemente tu situación"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Enviar solicitud</button>
+        <p class="form-msg" id="formMsg">Gracias, hemos recibido tu solicitud. Te contactaremos pronto.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-col">
+      <div class="brand">LEX<span class="dot">·</span>NOVA</div>
+      <p>Firma jurídica · Estrategia, experiencia, resultados.</p>
+    </div>
+    <div class="foot-col">
+      <p>Portal Hidalgo No. 14, interior 18, planta alta</p>
+      <p><a href="tel:+523421096683">342 109 6683</a></p>
+      <p><a href="tel:+523421057901">342 105 7901</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Lex Nova, Firma Jurídica. Todos los derechos reservados.</div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show'); });
+  }, {threshold:0.15});
+  reveals.forEach(el=>obs.observe(el));
+
+  // Contact form (demo — no backend connected)
+  const form = document.getElementById('contactForm');
+  const msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    msg.style.display = 'block';
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
